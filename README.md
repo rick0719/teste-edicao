@@ -1,8 +1,8 @@
-# Repositório de Teste
+# Repositório de Teste - Atualizado
 
-Este repositório foi criado para testar operações de edição via A30 Command.
+Este repositório foi criado e editado via A30 Command.
 
 ## Status
 - [x] Criação de repositório ✅
-- [x] Escrita de arquivo ✅
-- [ ] Edição pendente
+- [x] Escrita/edição de arquivo ✅
+- [ ] Excluir pendente
